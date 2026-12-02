@@ -64,7 +64,7 @@
                     <li><a class="nav-link momo-trust current" href="/">Home</a></li>
                     <li><a class="nav-link momo-trust" href="/about">About</a></li>
                     <li><a class="nav-link momo-trust" href="/projects">Projects</a></li>
-                    <li><a class="nav-link momo-trust" href="/contact">Contact</a></li>
+                    <li><a class="nav-link momo-trust" href="/#contact">Contact</a></li>
                 </ul>
             </nav>
         </header>
@@ -332,6 +332,37 @@
                     <div class="box border"></div>
                 </div>
             </section>
+
+            <section class="home-contact border" id="contact">
+                <h2 class="header">Contact</h2>
+                <div class="contact-info">
+                    <h2 class="main-text">Think we’d work well on a project together, or just want to say hello?</h2>
+                    <ul>
+                        <li><a href="">Email</a></li>
+                        <li><a href="">LinkedIn</a></li>
+                        <li><a href="">GitHub</a></li>
+
+                    </ul>
+                </div>
+                <div class="form-container">
+                    <form name="contact" method="POST" netlify-honeypot="website" data-netilfy="true">
+                        <label for="name">Name <span class="req-tag">(required)</span></label>
+                        <input type="text" id="name" name="name" placeholder="Johnny Appleseed" required />
+                        <label for="email">Email <span class="req-tag">(required)</span></label>
+                        <input type="email" id="email" name="email" placeholder="someone@example.com" required />
+                        <label class="website">
+                            Your Website: <input name="website" type="text" />
+                        </label>
+                        <label for="subject">Subject <span class="req-tag">(required)</span></label>
+                        <input type="text" id="subject" name="subject"
+                            placeholder="Hey! I think you'd make a great fit!" required>
+                        <label for="message">Message <span class="req-tag">(required)</span></label>
+                        <textarea type="text" id="message" name="message" placeholder="Write your message here..."
+                            required></textarea>
+                        <button class="button" type="submit">Submit</button>
+                    </form>
+                </div>
+            </section>
         </main>
         <footer>
             <div class="footer-container">
@@ -355,7 +386,7 @@
                         <li><a class="footer-link" href="/">Home</a></li>
                         <li><a class="footer-link" href="/about">About</a></li>
                         <li><a class="footer-link" href="/projects">Projects</a></li>
-                        <li><a class="footer-link" href="/contact">Contact</a></li>
+                        <li><a class="footer-link" href="/#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-elsewhere">
