@@ -15,6 +15,11 @@
     --plus-size: 21px;
     --plus-offset: -11px;
 
+
+    --mail-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M29.3332 8.00016C29.3332 6.5335 28.1332 5.3335 26.6665 5.3335H5.33317C3.8665 5.3335 2.6665 6.5335 2.6665 8.00016M29.3332 8.00016V24.0002C29.3332 25.4668 28.1332 26.6668 26.6665 26.6668H5.33317C3.8665 26.6668 2.6665 25.4668 2.6665 24.0002V8.00016M29.3332 8.00016L15.9998 17.3335L2.6665 8.00016" stroke-width="2" stroke-linecap="round" stroke="%234A5759" stroke-linejoin="round"/></svg>');
+    --linked-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.3332 10.6665C23.4549 10.6665 25.4897 11.5094 26.99 13.0097C28.4903 14.5099 29.3332 16.5448 29.3332 18.6665V27.9998H23.9998V18.6665C23.9998 17.9593 23.7189 17.281 23.2188 16.7809C22.7187 16.2808 22.0404 15.9998 21.3332 15.9998C20.6259 15.9998 19.9476 16.2808 19.4476 16.7809C18.9475 17.281 18.6665 17.9593 18.6665 18.6665V27.9998H13.3332V18.6665C13.3332 16.5448 14.176 14.5099 15.6763 13.0097C17.1766 11.5094 19.2114 10.6665 21.3332 10.6665ZM2.6665 11.9998H7.99984V27.9998H2.6665V11.9998ZM7.99984 5.33317C7.99984 6.80593 6.80593 7.99984 5.33317 7.99984C3.86041 7.99984 2.6665 6.80593 2.6665 5.33317C2.6665 3.86041 3.86041 2.6665 5.33317 2.6665C6.80593 2.6665 7.99984 3.86041 7.99984 5.33317Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
+    --github-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.9998 25.3336C5.33317 27.3336 5.33317 22.0002 2.6665 21.3336M21.3332 29.3336V24.1736C21.3832 23.5378 21.2973 22.8986 21.0812 22.2986C20.8651 21.6986 20.5237 21.1515 20.0798 20.6936C24.2665 20.2269 28.6665 18.6402 28.6665 11.3602C28.6662 9.49868 27.9501 7.70851 26.6665 6.36024C27.2743 4.73158 27.2313 2.93137 26.5465 1.33358C26.5465 1.33358 24.9732 0.866909 21.3332 3.30691C18.2772 2.47867 15.0558 2.47867 11.9998 3.30691C8.35984 0.866909 6.7865 1.33358 6.7865 1.33358C6.10167 2.93137 6.0587 4.73158 6.6665 6.36024C5.37334 7.71851 4.65653 9.52486 4.6665 11.4002C4.6665 18.6269 9.0665 20.2136 13.2532 20.7336C12.8145 21.1869 12.4762 21.7274 12.2602 22.3201C12.0443 22.9128 11.9556 23.5443 11.9998 24.1736V29.3336" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
+
 }
 
 /* :root {
@@ -93,6 +98,7 @@ a.inline-link {
 
 a:hover {
     color: var(--accent-colour);
+    stroke: var(--accent-colour);
 }
 
 ul {
@@ -111,6 +117,25 @@ h5,
 h6 {
     font-family: "Geologica", sans-serif;
     font-weight: 500;
+}
+
+/* ICONS */
+.i-32 {
+    height: 32px;
+    aspect-ratio: 1/1;
+    display: inline-block;
+}
+
+.mail-32 {
+    background-image: var(--mail-svg-32);
+}
+
+.linked-32 {
+    background-image: var(--linked-svg-32);
+}
+
+.github-32 {
+    background-image: var(--github-svg-32);
 }
 
 .button {
@@ -506,12 +531,17 @@ em {
     margin-top: 4rem;
 }
 
+
 .about>:first-child {
     max-width: 950px;
 }
 
 .about-content {
     padding: 1rem;
+}
+
+.about-blurb {
+    padding: 2rem;
 }
 
 .about-content>.bottom-bar {
@@ -814,7 +844,7 @@ em {
 
 /* ADAPTABLE*/
 .adaptable {
-    margin-top: 10rem;
+    margin: 5rem auto;
     min-height: min(45vw, calc((2/5)*1900px));
     display: grid;
     place-items: center;
@@ -894,6 +924,11 @@ footer {
     justify-content: space-between;
 }
 
+.footer-bottom>div {
+    display: flex;
+    gap: 2rem;
+}
+
 /* ICONS */
 .tag-icon {
     content: "";
@@ -933,7 +968,7 @@ form>* {
 
 form>label {
     font-family: "Geologica", sans-serif;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 0.25rem;
 }
 
@@ -966,11 +1001,31 @@ form>button {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: min-content 1fr;
+    margin-bottom: 5rem;
 }
 
 .contact-info {
     grid-column: 1;
+    justify-self: center;
+    padding: 2rem;
+    max-width: 500px;
+    margin-top: 1rem;
 }
+
+.contact-info ul {
+    padding-top: 1.5rem;
+}
+
+.contact-info li>a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 2rem;
+}
+
+
 
 .form-container {
     grid-column: 2;
@@ -1108,6 +1163,10 @@ blockquote>h2:before {
 
 
 @media (max-width: 1305px) {
+    main>section {
+        width: 95%;
+    }
+
     .project-card-container {
         display: flex;
         flex-wrap: wrap;
