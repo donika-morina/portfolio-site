@@ -500,10 +500,12 @@ header {
 
 .see-more>svg {
     transition: transform 0.2s ease-out;
+    height: 20px;
+    width: 20px;
 }
 
 .see-more:hover>svg {
-    transform: translate(50%, 0);
+    transform: translate(25%, 0);
 }
 
 /* Horizontal Scroll*/
@@ -659,7 +661,7 @@ em {
     width: 24%;
     max-width: 275px;
     min-height: 4.75rem;
-    border: 2px solid var(--text-colour);
+    border: 1px solid var(--text-colour);
     border-radius: 5px;
     padding: 0.5rem;
     position: absolute;
@@ -743,7 +745,7 @@ em {
     transform: translate(-50%, -50%);
     width: calc(2 * var(--project-card-width));
     height: calc(1.75 * var(--project-card-width) - 50px);
-    border: 3px dashed var(--text-colour);
+    border: 2px dashed var(--text-colour);
     border-radius: 50%;
     z-index: 0;
 }
@@ -751,7 +753,8 @@ em {
 .project-card {
     position: relative;
     width: var(--project-card-width);
-    height: var(--project-card-height);
+    /* height: var(--project-card-height); */
+    aspect-ratio: 16/15;
     z-index: 1;
     align-self: center;
     justify-self: center;
@@ -1108,7 +1111,7 @@ form>button {
     display: flex;
     align-items: center;
     gap: 1rem;
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 400;
     margin-top: 2rem;
 }
@@ -1122,6 +1125,8 @@ form>button {
     align-items: center;
     height: 100%;
     place-self: center;
+    max-width: 500px;
+    padding: 0.5rem;
 }
 
 .website {
@@ -1322,8 +1327,83 @@ blockquote>h2:before {
     }
 }
 
+@media (max-width: 1000px) {
+    .home-contact {
+        display: block;
+    }
+
+    .home-contact>* {
+        margin: auto;
+    }
+
+    .navbar ul {
+        padding: 1.75rem 1rem 1.25rem 1rem;
+        gap: 2rem;
+    }
+}
+
 @media (max-width: 745px) {
+
+    * {
+        font-size: 12px;
+    }
+
     .hero-heading h1 {
         text-wrap-mode: wrap;
+    }
+
+    .tool-info {
+        display: none;
+    }
+
+    .tool {
+        width: fit-content;
+        grid-template-columns: 1fr;
+        aspect-ratio: 1/1;
+    }
+
+    .about>:last-child {
+        display: none;
+    }
+
+    .about {
+        justify-content: center;
+    }
+
+    .form-container {
+        margin: 0;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 625px) {
+    .project-card {
+        width: 92vw;
+        max-width: var(--project-card-width);
+    }
+
+    * {
+        font-size: 10px;
+    }
+
+    .box-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .box:nth-child(odd) {
+        display: none;
+    }
+
+    .box:nth-child(2) {
+        max-width: 60vw;
+    }
+
+    .box:nth-child(2).expanding {
+        max-width: 85vw;
     }
 }
