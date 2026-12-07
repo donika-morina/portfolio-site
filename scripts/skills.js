@@ -83,10 +83,13 @@ function createWorld() {
 }
 
 let timeout = false;
+let lastWidth = window.innerWidth;
 
 window.addEventListener("resize", () => {
-	clearTimeout(timeout);
-	timeout = setTimeout(createWorld, 250);
+	if (lastWidth != window.innerWidth) {
+		clearTimeout(timeout);
+		timeout = setTimeout(createWorld, 250);
+	}
 });
 
 createWorld();
