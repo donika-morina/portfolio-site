@@ -5,12 +5,11 @@ let activeFilter = "Featured";
 
 function animateProjects() {
 	gsap.from(".project-item.show", {
-		duration: 0.5,
+		duration: 0.4,
 		opacity: 0,
-		x: 150,
-		stagger: 0.1,
-		ease: "power1.out",
-		overwrite: "auto",
+		x: 200,
+		stagger: 0.15,
+		ease: "power1.inOut",
 	});
 }
 

@@ -71,6 +71,10 @@ body {
     border-right: 2px var(--text-colour-translucent) solid;
 }
 
+main {
+    flex-grow: 1;
+}
+
 .textured {
     position: relative;
 }
@@ -1002,7 +1006,7 @@ footer {
     padding: 2rem 3rem;
     border-top: 12px solid transparent;
     border-image: var(--border-svg) 13 round;
-    margin-top: auto;
+    /* margin-top: auto; */
 }
 
 .footer-container {
