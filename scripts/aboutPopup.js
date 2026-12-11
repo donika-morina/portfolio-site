@@ -25,14 +25,10 @@ function createPopup(name, top, left, targ) {
 	const halfPopupWidth = 162;
 	const popup = stringToElement(
 		`<div class="popup">
-            <div class="popup-header"><button class="close-btn"></button></div>
+            <div class="popup-header"><div class="dragbar"></div><button class="close-btn"></button></div>
             <p>${footnotes[name]}</p>
         </div>`,
 	);
-
-	popup.querySelector(".close-btn").addEventListener("click", (e) => {
-		e.target.parentNode.parentNode.remove();
-	});
 
 	popup.style.top = top + targ.offsetHeight + 5 + "px";
 	// if the text has wrapped, use container offsetLeft
@@ -42,7 +38,11 @@ function createPopup(name, top, left, targ) {
 		popup.style.left =
 			Math.min(site.offsetWidth - halfPopupWidth * 2 - 10, Math.max(0, left + Math.floor(targ.offsetWidth / 2) - halfPopupWidth)) + "px";
 	}
-	makeDraggable(popup.querySelector(".popup-header"));
+	makeDraggable(popup.querySelector(".dragbar"));
+
+	popup.querySelector(".close-btn").addEventListener("click", (e) => {
+		e.target.parentNode.parentNode.remove();
+	});
 	site.appendChild(popup);
 }
 
@@ -60,21 +60,20 @@ function makeDraggable(element) {
 		pos2 = 0,
 		pos3 = 0,
 		pos4 = 0;
-	element.addEventListener("mousedown", dragMouseDown);
+	element.addEventListener("pointerdown", dragMouseDown);
 
 	function dragMouseDown(e) {
-		e = e || window.event;
 		e.preventDefault();
-		// get the mouse cursor position at startup:
+		element.setPointerCapture(e.pointerId);
+
 		pos3 = e.clientX;
 		pos4 = e.clientY;
-		document.onmouseup = closeDragElement;
-		// call a function whenever the cursor moves:
-		document.onmousemove = elementDrag;
+
+		document.onpointerup = closeDragElement;
+		document.onpointermove = elementDrag;
 	}
 
 	function elementDrag(e) {
-		e = e || window.event;
 		e.preventDefault();
 		// calculate the new cursor position:
 		pos1 = pos3 - e.clientX;
@@ -82,13 +81,15 @@ function makeDraggable(element) {
 		pos3 = e.clientX;
 		pos4 = e.clientY;
 		// set the element's new position:
-		element.parentNode.style.top = element.parentNode.offsetTop - pos2 + "px";
-		element.parentNode.style.left = element.parentNode.offsetLeft - pos1 + "px";
+		element.parentNode.parentNode.style.top = element.parentNode.parentNode.offsetTop - pos2 + "px";
+		element.parentNode.parentNode.style.left = element.parentNode.parentNode.offsetLeft - pos1 + "px";
 	}
 
-	function closeDragElement() {
+	function closeDragElement(e) {
 		// stop moving when mouse button is released:
-		document.onmouseup = null;
-		document.onmousemove = null;
+		document.onpointerup = null;
+		document.onpointermove = null;
+
+		element.releasePointerCapture(e.pointerId);
 	}
 }
