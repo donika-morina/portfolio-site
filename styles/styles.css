@@ -1,7 +1,7 @@
 :root {
     --bg-colour: #fafafa;
     --bg-colour-translucent: #fafafa59;
-    --text-colour: #4A5759;
+    --text-colour: #4a5759;
     --accent-colour: #EDAFB8;
     --accent-translucent: #eda5b863;
     --text-colour-translucent: #4a575917;
@@ -16,15 +16,6 @@
     --plus-svg: url('data:image/svg+xml;utf8, <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="10.5" y1="21" x2="10.5" stroke="%234A5759"/><line y1="10.5" x2="21" y2="10.5" stroke="%234A5759"/></svg>');
     --plus-size: 21px;
     --plus-offset: -11px;
-
-
-    --mail-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M29.3332 8.00016C29.3332 6.5335 28.1332 5.3335 26.6665 5.3335H5.33317C3.8665 5.3335 2.6665 6.5335 2.6665 8.00016M29.3332 8.00016V24.0002C29.3332 25.4668 28.1332 26.6668 26.6665 26.6668H5.33317C3.8665 26.6668 2.6665 25.4668 2.6665 24.0002V8.00016M29.3332 8.00016L15.9998 17.3335L2.6665 8.00016" stroke-width="2" stroke-linecap="round" stroke="%234A5759" stroke-linejoin="round"/></svg>');
-    --linked-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.3332 10.6665C23.4549 10.6665 25.4897 11.5094 26.99 13.0097C28.4903 14.5099 29.3332 16.5448 29.3332 18.6665V27.9998H23.9998V18.6665C23.9998 17.9593 23.7189 17.281 23.2188 16.7809C22.7187 16.2808 22.0404 15.9998 21.3332 15.9998C20.6259 15.9998 19.9476 16.2808 19.4476 16.7809C18.9475 17.281 18.6665 17.9593 18.6665 18.6665V27.9998H13.3332V18.6665C13.3332 16.5448 14.176 14.5099 15.6763 13.0097C17.1766 11.5094 19.2114 10.6665 21.3332 10.6665ZM2.6665 11.9998H7.99984V27.9998H2.6665V11.9998ZM7.99984 5.33317C7.99984 6.80593 6.80593 7.99984 5.33317 7.99984C3.86041 7.99984 2.6665 6.80593 2.6665 5.33317C2.6665 3.86041 3.86041 2.6665 5.33317 2.6665C6.80593 2.6665 7.99984 3.86041 7.99984 5.33317Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
-    --github-svg-32: url('data:image/svg+xml;utf8, <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.9998 25.3336C5.33317 27.3336 5.33317 22.0002 2.6665 21.3336M21.3332 29.3336V24.1736C21.3832 23.5378 21.2973 22.8986 21.0812 22.2986C20.8651 21.6986 20.5237 21.1515 20.0798 20.6936C24.2665 20.2269 28.6665 18.6402 28.6665 11.3602C28.6662 9.49868 27.9501 7.70851 26.6665 6.36024C27.2743 4.73158 27.2313 2.93137 26.5465 1.33358C26.5465 1.33358 24.9732 0.866909 21.3332 3.30691C18.2772 2.47867 15.0558 2.47867 11.9998 3.30691C8.35984 0.866909 6.7865 1.33358 6.7865 1.33358C6.10167 2.93137 6.0587 4.73158 6.6665 6.36024C5.37334 7.71851 4.65653 9.52486 4.6665 11.4002C4.6665 18.6269 9.0665 20.2136 13.2532 20.7336C12.8145 21.1869 12.4762 21.7274 12.2602 22.3201C12.0443 22.9128 11.9556 23.5443 11.9998 24.1736V29.3336" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
-
-    --mail-svg-16: url('data:image/svg+xml;utf8, <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M29.3332 8.00016C29.3332 6.5335 28.1332 5.3335 26.6665 5.3335H5.33317C3.8665 5.3335 2.6665 6.5335 2.6665 8.00016M29.3332 8.00016V24.0002C29.3332 25.4668 28.1332 26.6668 26.6665 26.6668H5.33317C3.8665 26.6668 2.6665 25.4668 2.6665 24.0002V8.00016M29.3332 8.00016L15.9998 17.3335L2.6665 8.00016" stroke-width="2" stroke-linecap="round" stroke="%234A5759" stroke-linejoin="round"/></svg>');
-    --linked-svg-16: url('data:image/svg+xml;utf8, <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.3332 10.6665C23.4549 10.6665 25.4897 11.5094 26.99 13.0097C28.4903 14.5099 29.3332 16.5448 29.3332 18.6665V27.9998H23.9998V18.6665C23.9998 17.9593 23.7189 17.281 23.2188 16.7809C22.7187 16.2808 22.0404 15.9998 21.3332 15.9998C20.6259 15.9998 19.9476 16.2808 19.4476 16.7809C18.9475 17.281 18.6665 17.9593 18.6665 18.6665V27.9998H13.3332V18.6665C13.3332 16.5448 14.176 14.5099 15.6763 13.0097C17.1766 11.5094 19.2114 10.6665 21.3332 10.6665ZM2.6665 11.9998H7.99984V27.9998H2.6665V11.9998ZM7.99984 5.33317C7.99984 6.80593 6.80593 7.99984 5.33317 7.99984C3.86041 7.99984 2.6665 6.80593 2.6665 5.33317C2.6665 3.86041 3.86041 2.6665 5.33317 2.6665C6.80593 2.6665 7.99984 3.86041 7.99984 5.33317Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
-    --github-svg-18: url('data:image/svg+xml;utf8, <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.75 14.25C3 15.375 3 12.375 1.5 12M12 16.5V13.5975C12.0281 13.2398 11.9798 12.8803 11.8583 12.5428C11.7367 12.2053 11.5447 11.8975 11.295 11.64C13.65 11.3775 16.125 10.485 16.125 6.38995C16.1248 5.34282 15.722 4.33585 15 3.57745C15.3419 2.66133 15.3177 1.64872 14.9325 0.749953C14.9325 0.749953 14.0475 0.487453 12 1.85995C10.281 1.39407 8.46899 1.39407 6.75 1.85995C4.7025 0.487453 3.8175 0.749953 3.8175 0.749953C3.43228 1.64872 3.40811 2.66133 3.75 3.57745C3.0226 4.34148 2.61939 5.35755 2.625 6.41245C2.625 10.4775 5.1 11.37 7.455 11.6625C7.20825 11.9174 7.01795 12.2215 6.89648 12.5549C6.77502 12.8883 6.72511 13.2435 6.75 13.5975V16.5" stroke-linecap="round" stroke-linejoin="round" stroke="%234A5759"/></svg>');
 
     --grid: linear-gradient(to right, var(--text-colour-translucent) 1px, transparent 1px),
         linear-gradient(to bottom, var(--text-colour-translucent) 1px, transparent 1px);
@@ -59,6 +50,7 @@
     color: var(--text-colour);
     font-family: "Noto Sans", sans-serif;
     font-weight: 300;
+
 }
 
 body {
@@ -88,11 +80,12 @@ body {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    opacity: 0.15;
+    opacity: 0.12;
     /* Adjust grain intensity (0.05 to 0.25 works best) */
     background-image: url("data:image/svg+xml, <svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='noiseFilter'><feTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch' /></filter><rect width='100%' height='100%' filter='url(%23noiseFilter)'/></svg>");
     background-repeat: repeat;
     background-size: 200px 200px;
+    z-index: 66;
 }
 
 a {
@@ -106,11 +99,13 @@ a {
 a svg {
     stroke: var(--text-colour);
     transition: stroke 0.2s ease;
+    height: 100%;
 }
 
 a.inline-link {
     font-size: inherit;
     text-decoration: underline;
+    display: inline-block;
 }
 
 a:hover {
@@ -140,24 +135,19 @@ h6 {
 }
 
 /* ICONS */
-.i-32,
-.i-18,
-.i-24 {
-    aspect-ratio: 1/1;
+i {
+    height: 1.15em;
+    width: auto;
     display: inline-block;
+    stroke: var(--text-colour);
 }
 
 .i-24 {
-    height: 24px;
+    height: 1.25em;
 }
 
 .i-32 {
     height: 32px;
-}
-
-.i-18 {
-    height: 18px;
-    stroke: var(--text-colour);
 }
 
 .mail-32 {
@@ -189,6 +179,8 @@ h6 {
     padding: 0.5rem 2.25rem;
     width: fit-content;
     background-color: var(--bg-colour);
+    display: block;
+    text-align: center;
 }
 
 .button:hover {
@@ -225,7 +217,7 @@ h6 {
 
 .border {
     position: relative;
-    border: 1px solid rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--text-colour-translucent);
 }
 
 .border::after,
@@ -292,7 +284,7 @@ header {
     display: flex;
     justify-content: end;
     background-color: var(--bg-colour);
-    z-index: 100;
+    z-index: 26;
 }
 
 .navbar ul {
@@ -352,6 +344,7 @@ header {
 
 /* Hero Section */
 .hero {
+    min-height: 500px;
     height: clamp(500px, calc(100vh - 9rem - 1px), 1080px);
     background-size: 40px 40px;
     background-image:
@@ -401,6 +394,18 @@ header {
     display: flex;
     grid-column: 1/4;
     grid-row: 2;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 10vw;
+}
+
+.hero-btns>* {
+    min-width: fit-content;
+    width: min(250px, 25vw);
+    padding: 1rem;
 }
 
 
@@ -630,8 +635,9 @@ em {
 } */
 
 .profile {
-    margin: 0 1.5rem 1.5rem;
+    margin: 0 2rem 2rem;
     width: 25vw;
+    max-width: 475px;
     aspect-ratio: 1/1;
     border-radius: 50%;
     background-color: var(--text-colour);
@@ -656,20 +662,15 @@ em {
 }
 
 .tool {
+    position: absolute;
     display: grid;
-    grid-template-columns: 1fr 3fr;
-    width: 24%;
+    grid-template-columns: 1fr 2fr;
+    place-items: center;
+    width: 22%;
     max-width: 275px;
-    min-height: 4.75rem;
     border: 1px solid var(--text-colour);
     border-radius: 5px;
-    padding: 0.5rem;
-    position: absolute;
     cursor: grab;
-}
-
-.tool,
-.tool * {
     user-select: none;
 }
 
@@ -678,16 +679,18 @@ em {
 }
 
 .tool-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    height: 3.5rem;
+    aspect-ratio: 1/1;
+    stroke: none;
+    padding: 0.25rem;
 }
 
 .tool-info {
     text-align: center;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.5rem;
 }
 
 .tool-info>h6 {
@@ -699,6 +702,7 @@ em {
 
 .tool-info>p {
     font-size: 0.9rem;
+    white-space: nowrap;
 }
 
 /* Projects Section */
@@ -822,7 +826,7 @@ em {
     width: 100%;
     aspect-ratio: 3/2;
     background-color: #dadada;
-    border: 1px solid var(--text-colour);
+    border: 1px solid var(--text-colour-translucent);
     border-radius: 5px;
 }
 
@@ -869,10 +873,18 @@ em {
     justify-content: space-between;
 }
 
+.card-back * {
+    font-size: 1.15rem;
+}
+
+.card-back>p {
+    line-height: 2rem;
+}
+
 .card-links {
     list-style: none;
     display: flex;
-    justify-content: start;
+    justify-content: space-between;
     gap: 2rem;
 }
 
@@ -1103,17 +1115,21 @@ form>button {
     margin-top: 1rem;
 }
 
-.contact-info ul {
+.contact-links {
     padding-top: 1.5rem;
 }
 
-.contact-info li>a {
+.contact-links li>a {
     display: flex;
     align-items: center;
     gap: 1rem;
     font-size: 1.5rem;
     font-weight: 400;
     margin-top: 2rem;
+}
+
+.contact-links i {
+    height: 2rem;
 }
 
 
@@ -1140,14 +1156,16 @@ form>button {
     border-image: var(--border-svg) 13 round;
     display: grid;
     grid-template-columns: 2fr 1fr;
-    padding: 5rem 3rem 2rem 3rem;
+    padding: 4rem 3rem;
     gap: 3rem;
+    place-items: center;
 }
 
 .content-404 {
     display: flex;
     flex-direction: column;
     width: 100%;
+    max-width: 900px;
 }
 
 .content-404>*:nth-child(odd) {
@@ -1181,6 +1199,12 @@ form>button {
 .content-404>.button {
     margin-top: 4rem;
     font-size: 1.75rem;
+}
+
+.picture-404>img {
+    width: 30vw;
+    max-width: 700px;
+    height: auto;
 }
 
 .colophon-container {
@@ -1325,9 +1349,12 @@ blockquote>h2:before {
     .align-right {
         text-align: right;
     }
+
+
+
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1090px) {
     .home-contact {
         display: block;
     }
@@ -1340,6 +1367,22 @@ blockquote>h2:before {
         padding: 1.75rem 1rem 1.25rem 1rem;
         gap: 2rem;
     }
+
+    .tool-info>h6 {
+        font-size: 1.35rem;
+    }
+
+    .tool-info>p {
+        display: none;
+    }
+
+    .container-404 {
+        grid-template-columns: 1fr;
+    }
+
+    .picture-404 {
+        display: none
+    }
 }
 
 @media (max-width: 745px) {
@@ -1348,8 +1391,13 @@ blockquote>h2:before {
         font-size: 12px;
     }
 
+    .hero {
+        height: 40vh;
+    }
+
     .hero-heading h1 {
         text-wrap-mode: wrap;
+        font-size: 4.25rem;
     }
 
     .tool-info {
@@ -1360,6 +1408,11 @@ blockquote>h2:before {
         width: fit-content;
         grid-template-columns: 1fr;
         aspect-ratio: 1/1;
+        height: 5rem;
+    }
+
+    .tool-icon {
+        height: 4rem;
     }
 
     .about>:last-child {
@@ -1368,10 +1421,19 @@ blockquote>h2:before {
 
     .about {
         justify-content: center;
+        grid-template-columns: 1fr;
     }
 
-    .form-container {
-        margin: 0;
+    .card-back {
+        padding: 2.5rem;
+    }
+
+    .card-back * {
+        font-size: 1.5rem;
+    }
+
+    .card-back>p {
+        line-height: 2.5rem;
     }
 
     form {
@@ -1384,10 +1446,6 @@ blockquote>h2:before {
     .project-card {
         width: 92vw;
         max-width: var(--project-card-width);
-    }
-
-    * {
-        font-size: 10px;
     }
 
     .box-container {

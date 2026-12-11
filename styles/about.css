@@ -102,7 +102,7 @@ sup {
 
 .popup {
     position: absolute;
-    width: clamp(175px, 30vw, 325px);
+    width: clamp(200px, 30vw, 325px);
     background-color: var(--bg-popup);
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
     border-radius: 5px;
