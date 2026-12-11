@@ -56,7 +56,6 @@
 }
 
 .project-container {
-    position: relative;
     padding: 3rem 0;
     width: 90%;
     max-width: 1500px;
@@ -70,20 +69,28 @@
 }
 
 .project-page-link {
-    position: relative;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
     aspect-ratio: 1 / 0.9;
     padding: 1.25rem;
-    width: clamp(350px, 35%, 400px);
+    width: clamp(350px, 25vw, 400px);
     border: 4px solid var(--text-colour);
     border-radius: 10px;
     background-color: var(--bg-colour);
     color: var(--text-colour);
     box-shadow: 10px 10px 0 var(--accent-colour);
     transition: box-shadow 0.2s ease-out, transform 0.2s ease-out;
+    cursor: pointer;
+}
+
+.project-item {
+    display: none;
+}
+
+.project-item.show {
+    display: block;
 }
 
 .project-page-link>div {
@@ -135,9 +142,4 @@
 .project-page-link:hover {
     box-shadow: 15px 15px 0 var(--accent-colour);
     transform: translateY(-5px);
-    cursor: pointer;
-}
-
-.project-page-link.hidden {
-    display: none;
 }
