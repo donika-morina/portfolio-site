@@ -4,13 +4,20 @@ const searchBar = document.getElementById("search");
 let activeFilter = "Featured";
 
 function animateProjects() {
-	gsap.from(".project-item.show", {
-		duration: 0.4,
-		opacity: 0,
-		x: 200,
-		stagger: 0.15,
-		ease: "power1.inOut",
-	});
+	gsap.fromTo(
+		".project-item.show",
+		{
+			duration: 0.3,
+			opacity: 0,
+			y: 150,
+		},
+		{
+			y: 0,
+			opacity: 1,
+			stagger: 0.1,
+			ease: "power1.inOut",
+		},
+	);
 }
 
 function filterProjects(activeFilter) {
@@ -66,11 +73,12 @@ searchBar.addEventListener("keyup", () => {
 	projects.forEach((project) => {
 		const content = Array.from(project.children[0].children);
 		if (projectMatches(content, search)) {
-			project.classList.remove("hidden");
+			project.parentNode.classList.add("show");
 		} else {
-			project.classList.add("hidden");
+			project.parentNode.classList.remove("show");
 		}
 	});
+	// animateProjects();
 });
 
 filterProjects(activeFilter);
