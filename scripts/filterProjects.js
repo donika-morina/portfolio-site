@@ -7,9 +7,9 @@ function animateProjects() {
 	gsap.fromTo(
 		".project-item.show",
 		{
-			duration: 0.3,
+			duration: 0.5,
 			opacity: 0,
-			y: 150,
+			y: 75,
 		},
 		{
 			y: 0,

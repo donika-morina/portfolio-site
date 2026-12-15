@@ -204,7 +204,7 @@
 
                             <div class="tool-info">
                                 <h6>JavaScript</h6>
-                                <p>Programming Language</p>
+                                <p>Language</p>
                             </div>
                         </div>
                         <div class="tool">
@@ -298,7 +298,7 @@
                     <div class="project-card">
                         <div class="project-card-content border">
                             <div class="card-front">
-                                <img src="/assets/thumbnails/thumbnail-games.png" alt="">
+                                <img loading="lazy" src="/assets/thumbnails/thumbnail-games.webp" alt="">
                                 <h4>The Games</h4>
                                 <div><i class="tag-icon"></i>
                                     <ul class="tags">
@@ -389,7 +389,7 @@
                     <div class="project-card">
                         <div class="project-card-content border">
                             <div class="card-front">
-                                <img src="/assets/thumbnails/thumbnail-media.png" alt="">
+                                <img loading="lazy" src="/assets/thumbnails/thumbnail-media.webp" alt="">
                                 <h4>Interactive DSA</h4>
                                 <div><i class="tag-icon"></i>
                                     <ul class="tags">
@@ -433,7 +433,7 @@
                     <div class="project-card">
                         <div class="project-card-content border">
                             <div class="card-front">
-                                <img src="/assets/thumbnails/thumbnail-desktop.png" alt="">
+                                <img loading="lazy" src="/assets/thumbnails/thumbnail-desktop.webp" alt="">
                                 <h4>The Desktop</h4>
                                 <div><i class="tag-icon"></i>
                                     <ul class="tags">
@@ -545,17 +545,18 @@
                 <div class="form-container">
                     <form name="contact" method="POST" netlify-honeypot="website" data-netilfy="true">
                         <label for="name">Name <span class="req-tag">(required)</span></label>
-                        <input type="text" id="name" name="name" placeholder="Your Name" required />
+                        <input type="text" id="name" name="name" autocomplete="name" placeholder="Your Name" required />
                         <label for="email">Email <span class="req-tag">(required)</span></label>
-                        <input type="email" id="email" name="email" placeholder="someone@example.com" required />
+                        <input type="email" id="email" name="email" autocomplete="email"
+                            placeholder="someone@example.com" required />
                         <label class="website">
                             Your Website: <input name="website" type="text" />
                         </label>
                         <label for="subject">Subject <span class="req-tag">(required)</span></label>
-                        <input type="text" id="subject" name="subject" placeholder="Hello!" required>
+                        <input type="text" id="subject" name="subject" autocomplete="off" placeholder="Hello!" required>
                         <label for="message">Message <span class="req-tag">(required)</span></label>
-                        <textarea type="text" id="message" name="message" placeholder="Write your message here..."
-                            required></textarea>
+                        <textarea type="text" id="message" name="message" autocomplete="off"
+                            placeholder="Write your message here..." required></textarea>
                         <button class="button" type="submit">Submit</button>
                     </form>
                 </div>

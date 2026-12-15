@@ -149,6 +149,7 @@ sup {
     align-items: center;
     justify-content: center;
     margin: 0.5rem;
+    background-color: #00000000;
 }
 
 .popup-header>button::before,
@@ -168,10 +169,6 @@ sup {
 
 .popup-header>button::after {
     transform: rotate(-45deg);
-}
-
-.popup-header>button:hover {
-    background-color: #00000000;
 }
 
 .popup-header>button:hover::before,
