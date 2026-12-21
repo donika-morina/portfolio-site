@@ -21,8 +21,22 @@ function stringToElement(html) {
 	return div.firstElementChild;
 }
 
-function createPopup(name, top, left, targ) {
-	const halfPopupWidth = 162;
+function centerElement(element, targ) {
+	const halfElementWidth = Math.floor(element.offsetWidth / 2);
+	element.style.top = targ.offsetTop + targ.offsetHeight + 5 + "px";
+	// if the text has wrapped, use container offsetLeft
+	if (targ.offsetHeight > 40) {
+		element.style.left = aboutSection.offsetLeft + "px";
+	} else {
+		element.style.left =
+			Math.min(site.offsetWidth - halfElementWidth * 2 - 10, Math.max(0, targ.offsetLeft + Math.floor(targ.offsetWidth / 2) - halfElementWidth)) + "px";
+	}
+}
+
+function createPopup(name, targ) {
+
+	const top = targ.offsetTop;
+	const left = targ.offsetLeft;
 	const popup = stringToElement(
 		`<div class="popup" id="popup-${name}">
             <div class="popup-header"><div class="dragbar"></div><button class="close-btn"></button></div>
@@ -30,31 +44,21 @@ function createPopup(name, top, left, targ) {
         </div>`,
 	);
 
-	function setPoint() {
-		popup.style.top = top + targ.offsetHeight + 5 + "px";
-		// if the text has wrapped, use container offsetLeft
-		if (targ.offsetHeight > 40) {
-			popup.style.left = aboutSection.offsetLeft + "px";
-		} else {
-			popup.style.left =
-				Math.min(site.offsetWidth - halfPopupWidth * 2 - 10, Math.max(0, left + Math.floor(targ.offsetWidth / 2) - halfPopupWidth)) + "px";
-		}
-	}
-
 	popup.querySelector(".close-btn").addEventListener("click", (e) => {
 		e.target.parentNode.parentNode.classList.remove("show");
-		setTimeout(setPoint, 500);
+		// setTimeout(setPoint, 500);
 	});
 
-	setPoint();
+	centerElement(popup, targ);
 	makeDraggable(popup.querySelector(".dragbar"));
 	site.appendChild(popup);
 }
 
-Array.from(document.getElementsByClassName("popup-btn")).map((btn) => {
-	createPopup(btn.id, btn.offsetTop, btn.offsetLeft, btn);
+Array.from(document.getElementsByClassName("popup-btn")).forEach((btn) => {
+	createPopup(btn.id, btn);
 	btn.addEventListener("click", (e) => {
 		const el = document.querySelector(`#popup-${e.target.id}`);
+		centerElement(el, e.target);
 		if (el) el.classList.add("show");
 	});
 });
