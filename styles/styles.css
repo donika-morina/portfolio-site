@@ -20,6 +20,8 @@
     --grid: linear-gradient(to right, var(--text-colour-translucent) 1px, transparent 1px),
         linear-gradient(to bottom, var(--text-colour-translucent) 1px, transparent 1px);
 
+    --overshoot: linear(0, -0.008 3.7%, -0.034 7.6%, -0.182 20.7%, -0.221 25.7%, -0.228 28.4%, -0.222 30.9%, -0.169 35.6%, -0.054 40.1%, 0.125 44.3%, 0.738 53.3%, 0.961 57.5%, 1.121 62.2%, 1.208 67.2%, 1.228 71.1%, 1.215 75.4%, 1.177 79.8%, 1.035 92.3%, 1.009 96.2%, 1);
+
 }
 
 

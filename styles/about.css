@@ -101,6 +101,7 @@ sup {
 }
 
 .popup {
+    visibility: hidden;
     position: absolute;
     width: clamp(200px, 30vw, 325px);
     background-color: var(--bg-popup);
@@ -110,6 +111,20 @@ sup {
     animation: popup 0.2s ease;
     cursor: default;
     touch-action: none;
+    transform: scale(0.2);
+}
+
+.popup.show {
+    visibility: visible;
+    transform: scale(1);
+}
+
+.popup,
+.popup.show {
+    transition-property: visibility, transform;
+    transition-duration: 400ms;
+    transition-timing-function: var(--overshoot);
+    transition-behavior: allow-discrete;
 }
 
 .popup-header {
