@@ -231,7 +231,7 @@ em {
 .about-blurb {
     padding: 2rem;
     font-size: 1.5rem;
-    font-weight: 300;
+    font-weight: 400;
     font-family: var(--noto);
 }
 
@@ -769,6 +769,10 @@ form>button {
 
     .tool-info>p {
         display: none;
+    }
+
+    .adaptable .main-text {
+        font-size: clamp(1rem, 3vw, 1.75rem);
     }
 }
 

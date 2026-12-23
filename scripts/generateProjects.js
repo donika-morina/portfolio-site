@@ -105,13 +105,6 @@ const PROJECTS = [
 		link: "https://donikasnotebook.com/media-journal/",
 	},
 	{
-		title: "Online Scoreboard",
-		desc: "",
-		tags: ["Web Development", "JavaScript"],
-		date: "",
-		link: "https://donikasnotebook.com/scoreboard/",
-	},
-	{
 		title: "Light Mode Extension",
 		desc: "",
 		tags: ["Web Development", "JavaScript", "Browser Extension"],
@@ -151,10 +144,10 @@ PROJECTS.forEach((project) => {
                 <p class="desc">${project.desc}</p>
                 <ul class="project-tags">
                     ${project.tags
-						.map((tag) => {
-							if (tag != "Featured") return "<li>" + tag + "</li>";
-						})
-						.join("\n")}
+			.map((tag) => {
+				if (tag != "Featured") return "<li>" + tag + "</li>";
+			})
+			.join("\n")}
                 </ul>
             </div>
             <p class="date">${project.date}</p>

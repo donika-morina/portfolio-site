@@ -13,7 +13,7 @@
     --project-card-height: 375px;
 
     --plus-svg-15: url('data:image/svg+xml;utf8, <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <line x1="7.5" y1="15" x2="7.5" stroke-width="1" stroke="%234A5759"/> <line y1="7.5" x2="15" y2="7.5" stroke-width="1" stroke="%234A5759"/></svg>');
-    --plus-svg: url('data:image/svg+xml;utf8, <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="10.5" y1="21" x2="10.5" stroke="%234A5759"/><line y1="10.5" x2="21" y2="10.5" stroke="%234A5759"/></svg>');
+    --plus-svg: url('data:image/svg+xml;utf8, <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="10.5" y1="21" x2="10.5" stroke="%234A5759"/><line y1="10.5" x2="21" y2="10.5" stroke="%234A5759" /></svg>');
     --plus-size: 21px;
     --plus-offset: -11px;
 
@@ -193,7 +193,7 @@ i {
 /* ************************ Element Border ************************ */
 .border {
     position: relative;
-    border: 1px solid var(--text-colour-translucent);
+    border: 1px solid rgb(from var(--text-colour) r g b / 0.5);
 }
 
 .border::after,
